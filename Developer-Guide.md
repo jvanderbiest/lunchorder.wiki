@@ -22,6 +22,10 @@ Run all installations / commands as administrator
 ```sh
 > git clone https://github.com/jvanderbiest/lunch-catalog
 ```
+- install npm packages from solution (workingdir = solutiondir)
+```sh
+> npm install
+```
 
 Install [VSCode] and open the cloned repo. Configure git in VSCode using
 ```sh
