@@ -8,10 +8,11 @@ Run all installations / commands as administrator
 ```bash
 > npm install npm -g
 ```
-- [angular-cli] and [gulp]
+- [angular-cli], [gulp] and [typescript] globally
 ```sh
 > npm install -g angular-cli
 > npm install -g gulp
+> npm install -g typescript
 ```
 - [chocolatey]
 - install git
@@ -37,4 +38,5 @@ Install [VSCode] and open the cloned repo. Configure git in VSCode using
    [gulp]: <https://www.npmjs.com/package/gulp>
    [chocolatey]: <https://chocolatey.org/install>
    [VSCode]: <https://code.visualstudio.com/Download>
+   [typescript]: <http://www.typescriptlang.org>
 
