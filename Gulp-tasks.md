@@ -14,7 +14,7 @@ With Angular we use Karma as our test runner. To integrate istanbul into karma, 
 For the backend we first build it using a gulp task and then we use [gulp-mocha](https://github.com/sindresorhus/gulp-mocha) to run our test suite. We also hook up gulp-istanbul so we have code coverage for our backend.
 
 ## What about TypeScript
-We currently have code coverage for our *.js files but it would be nice if we could see the actual TypeScript files (*.ts) with code coverage.
+We currently have code coverage for our transpiled *.js files but it would be nice if we could see the actual TypeScript files (*.ts) with code coverage.
 For that we can use the [remap-istanbul](https://github.com/SitePen/remap-istanbul) library. Does the job very well.
 
 ## Coveralls
