@@ -33,6 +33,17 @@ Install [VSCode] and open the cloned repo. Configure git in VSCode using
 > git config --global user.name "your name"
 > git config --global user.email youremail@address.com
 ```
+
+Run the frontend
+```sh
+> ng serve
+```
+
+Run the backend
+```sh
+> gulp backend
+```
+
    [node.js]: <https://nodejs.org/en/download/>
    [angular-cli]: <https://www.npmjs.com/package/angular-cli>
    [gulp]: <https://www.npmjs.com/package/gulp>
